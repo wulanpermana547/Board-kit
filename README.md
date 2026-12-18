@@ -1,2 +1,2 @@
 # Board-kit
-Nothing fancy in Board kit, just work I wanted to keep around. Board kit kicked off as a weekend thing and slowly grew from there. I keep Board kit short and simple so it stays useful.
+Local JSON task board by Bella Halim (Padang), Python 3.8+, no dependencies: `python board.py add "Write docs"`, `python board.py list`, `python board.py move 1 done`; optional `--file PATH` before the command (default: `board.json`). Tests: `python -m unittest`.
